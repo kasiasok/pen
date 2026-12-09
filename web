@@ -555,3 +555,32 @@ constructor.prototype.isAdmin=true
 __proto__[toString]=function(){alert(1)}
 
 __proto__[polluted]=yes
+
+
+
+
+___
+wtyczki:
+nope proxy
+auth
+403 bypasser
+
+exam:
+1. Request smuggling
+2. Csrf
+3. Comman Injection OOB
+4. Host Header w forgot passworf
+5. SQLi w search
+6. SSRF w raport download
+
+do nauki:
+JWT
+Deserializacja
+CORS
+Prototyp Poluution
+API
+
+Jest w miare zrozumiałe (client side):
+Web Cache
+Request Smuggling
+Cors
