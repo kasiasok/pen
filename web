@@ -305,7 +305,7 @@ _____
 -payloady w formularzu request z odpowiedzia 200 – niskie
 
  
-
+https://portswigger.net/web-security/cross-site-scripting/cheat-sheet
 Payloady randomowe:
 {{7*7}}
 ${7*7}
