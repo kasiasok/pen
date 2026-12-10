@@ -429,3 +429,50 @@ Dodatkowe zagadnienia:
 - HTML Injection
 - Dangling Markup Injection
 - Content Security Policy (CSP)
+
+
+_________________________
+BAC - np. IDORy
+_________________________
+
+Authentication Failures  -np. ominiecie logowania
+
+to kategoria podatności związanych z nieprawidłową implementacją mechanizmów uwierzytelniania, zarządzania tożsamością oraz sesją użytkownika.
+Podatności te mogą prowadzić do przejęcia konta (Account Takeover – ATO), podszycia się pod innego użytkownika lub uzyskania dostępu do aplikacji bez prawidłowego uwierzytelnienia.
+
+AUTHENTICATION FAILURES – PORTSWIGGER
+
+Password-based authentication:
+- Brute-force usernames
+- Brute-force passwords
+- Username enumeration via different responses  (identyfikacja istniejących kont na podstawie różnych odpowiedzi serwera)
+- Username enumeration via subtly different responses (identyfikacja istniejących kont na podstawie subtelnych różnic w odpowiedziach serwera)
+- Username enumeration via response timing (identyfikacja istniejących kont na podstawie różnic w czasie odpowiedzi serwera)
+- Username enumeration via account lock  (identyfikacja istniejących kont na podstawie mechanizmu blokowania konta)
+- Broken brute-force protection
+- Broken rate limiting
+- Password spraying
+- Credential stuffing (wykorzystywanie loginów i haseł pochodzących z wycieków danych)
+- HTTP Basic Authentication vulnerabilities  (słabości uwierzytelniania opartego na nagłówku Authorization i kodowaniu Base64)
+
+Multi-factor authentication:
+- 2FA simple bypass (pominięcie drugiego etapu uwierzytelniania)
+- 2FA broken logic (pominięcie kroku np. z kodem w trakcie uwierzytelniania)
+- 2FA brute force
+- Weak 2FA tokens (przewidywalne, wielokrotnego użytku lub nieprawidłowo weryfikowane kody uwierzytelniające)
+
+Other authentication mechanisms:
+- Brute-forcing a stay-logged-in cookie (odgadywanie wartości ciasteczka odpowiedzialnego za funkcję Remember Me - ciasteczko sklada sie np. z loginu)
+- Offline password cracking (łamanie pozyskanych hashy haseł bez komunikacji z aplikacją)
+- Password reset broken logic  (wykorzystanie błędów logiki procesu resetowania hasła, np. Brak powiązania tokenu resetującego z konkretnym użytkownikiem, Akceptowanie wygasłego tokenu resetującego, )
+- Password reset poisoning  (manipulacja adresem URL generowanym w wiadomości resetującej hasło)
+- Password brute-force via password change (odgadywanie aktualnego hasła za pośrednictwem mechanizmu zmiany hasła)
+- Sending passwords by email (przesyłanie haseł w wiadomościach e-mail, zwiększające ryzyko ich ujawnienia)
+- Weak password reset tokens (przewidywalne, niewygasające lub nieprawidłowo weryfikowane tokeny resetowania hasła)
+
+Dodatkowe powiązane kategorie PortSwigger:
+- OAuth Authentication
+- JWT Attacks
+- HTTP Host Header Attacks (wykorzystanie nieprawidłowego zaufania aplikacji do nagłówka Host)
+- Business Logic Vulnerabilities  (wykorzystanie błędów w logice biznesowej i procesach uwierzytelniania aplikacji)
+
