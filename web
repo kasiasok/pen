@@ -40,8 +40,8 @@ nuclei
 fuff SWAGGER
 _____
 Tokeny csrf
-
-najpierw testujemy w repeaterze, dopiero jak znajdziemy metode to robimy CSRF PoC:
+Metoda Karola: POST -> GET, CSRF PoC: <meta name="referrer" content="no-referrer">
+najpierw testujemy w repeaterze, dopiero jak znajdziemy metode to robimy CSRF PoC
 
 usuniecie parametru tokenu
 usuniecie wartosci tokenu
